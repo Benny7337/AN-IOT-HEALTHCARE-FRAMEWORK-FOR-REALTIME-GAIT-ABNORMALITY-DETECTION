@@ -1,0 +1,2 @@
+# AN-IOT-HEALTHCARE-FRAMEWORK-FOR-REALTIME-GAIT-ABNORMALITY-DETECTION
+This project presents a low-cost, portable gait analysis system using a Raspberry Pi and camera module for detecting abnormal walking patterns. Using Python (OpenCV, NumPy, Pandas), it extracts key gait parameters and classifies gait with 92% accuracy, offering an efficient, accessible alternative to traditional lab-based systems.
