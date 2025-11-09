@@ -1,0 +1,18 @@
+1.Open VS Code
+
+2.Activate the Python environment
+	conda activate gaitenv
+
+3.Show the dataset
+	Get-Content .\data\features_labels.csv
+
+4.Train the model
+	python .\src\train_model.py
+
+5.Run inference in real time (camera)
+	python .\src\threaded_infer.py
+
+6.Close the demo
+	Press ‘q’ to stop the video feed.
+
+	The system automatically saves feature logs and outputs for further analysis.
